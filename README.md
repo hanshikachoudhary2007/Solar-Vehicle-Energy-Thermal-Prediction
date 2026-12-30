@@ -59,7 +59,7 @@ Python · NumPy · Pandas · SciPy · scikit-learn · XGBoost · TensorFlow/Kera
 Python 3.12 in a clean Linux/Colab environment is a suitable starting point for the pinned dependencies. Platform-specific packages may need adjustment on other systems.
 
 ```bash
-git clone https://github.com/hanshikachoudhary2007/innovation_solarmobil.git
+git clone https://github.com/hanshikachoudhary2007/Solar-Vehicle-Energy-Thermal-Prediction.git
 cd innovation_solarmobil
 python -m venv .venv
 source .venv/bin/activate
@@ -72,7 +72,7 @@ Open the energy or thermal notebook and run cells from top to bottom. Neither re
 ## Repository structure
 
 ```text
-innovation_solarmobil/
+Solar-Vehicle-Energy-Thermal-Prediction/
 ├── 01_energy_prediction_model.ipynb
 ├── 02_thermal_prediction_model.ipynb
 ├── README.md
