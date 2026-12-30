@@ -1,0 +1,13 @@
+numpy==2.0.2
+pandas==2.2.3
+scipy==1.15.2
+scikit-learn==1.6.1
+xgboost==2.1.4
+matplotlib==3.10.1
+joblib==1.4.2
+tensorflow-cpu==2.18.1
+keras==3.8.0
+protobuf==5.29.6
+onnx==1.17.0
+onnxruntime==1.21.0
+notebook
