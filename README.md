@@ -1,6 +1,6 @@
 # Solar Vehicle Energy & Thermal Prediction
 
-Hybrid physics-based machine learning for solar-powered race vehicles, developed as part of the AI/ML Strategy subsystem at SolarMobil Manipal.
+Hybrid physics-based machine learning for solar-powered race vehicles, developed as part of the Strategy subsystem at SolarMobil Manipal.
 
 ## Overview
 
@@ -95,6 +95,6 @@ Running the notebooks generates local `energy_segment_artifacts/` and `thermal_a
 ## Author
 
 Hanshika Choudhary — B.Tech Computer Science and Engineering, MIT Manipal  
-AI/ML Strategy, SolarMobil Manipal
+Strategy Subsytem,SolarMobil Manipal
 
 GitHub: [hanshikachoudhary2007](https://github.com/hanshikachoudhary2007)
